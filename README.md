@@ -453,6 +453,14 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
       <td align="center">-</td>
       <td>-</td>
     </tr>
+  <tr>
+      <td><strong>Revert v4lend</strong></td>
+      <td>Uniswap v4-native lending</td>
+      <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
+      <td> 6 H, 21 M</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
 </table>
 
 ## 🛡️ Protocol Contributions
