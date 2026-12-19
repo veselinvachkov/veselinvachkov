@@ -34,9 +34,17 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <th width="110">:date: Date</th>
     <th width="140">:briefcase: Provider</th>
   </tr>
+  <tr>
+  <td align="center"><strong>32</strong></td>
+    <td><a href="https://www.ostium.com/">Ostium</a></td>
+    <td>Prime-grade execution on Real World Asset perpetuals</td>
+    <td align="center">private</td>
+    <td>December 2026</td>
+    <td><a href="https://www.pashov.com/process">Pashov Audit Group</a></td>
+  </tr>
     <tr>
     <td align="center"><strong>31</strong></td>
-    <td>Yield Fields</td>
+    <td><a href="https://x.com/YieldFields_RH">Yield Fields</a></td>
     <td>Farming game on Robinhood Chain where players grow crops, earn rewards.</td>
     <td align="center">private</td>
     <td>November 2026</td>
@@ -62,14 +70,14 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center"><strong>28</strong></td>
     <td><a href="https://oxley.fun/">Oxley</a></td>
     <td>Launches tokens through auctions, then opens post-auction trading.</td>
-    <td align="center">private</td>
+    <td align="center"><a href="https://github.com/Valves-Sec/reports/blob/main/Oxley.pdf">Report PDF</a></td>
     <td>November 2026</td>
     <td><a href="https://oxley.fun/">Oxley</a></td>
   </tr>
     <tr>
     <td align="center"><strong>27</strong></td>
     <td><a href="https://app.uniswap.org/">Uniswap</a></td>
-    <td>Decentralized cryptocurrency exchange that allows users to trade tokens directly with one</td>
+    <td>Decentralized cryptocurrency exchange that allows users to trade tokens directly with one another.</td>
     <td align="center">private</td>
     <td>November 2026</td>
     <td><a href="https://audit-engine.sherlock.xyz/">Sherlock</a></td>
@@ -85,7 +93,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <tr>
   <td align="center"><strong>25</strong></td>
     <td><a href="https://www.raidollar.tech/">RAI Dollar</a></td>
-    <td>Мulti-collateral floating-par CDP stablecoin protocol.</td>
+    <td>Multi-collateral floating-par CDP stablecoin protocol.</td>
     <td align="center">private</td>
     <td>October 2026</td>
     <td><a href="https://www.pashov.com/process">Pashov Audit Group</a></td>
@@ -94,7 +102,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center"><strong>24</strong></td>
     <td><a href="https://parestocks.com/">Pare 3</a></td>
     <td>PARE splits ERC-8056 tokenized stocks on Robinhood Chain (chain id 4663) into a principal token (PT) and a yield token (YT) per series, and publishes a public multiplier oracle for lenders.</td>
-    <td align="center">Report PDF</td>
+    <td align="center"><a href="https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf">Report PDF</a></td>
     <td>October 2026</td>
     <td><a href="https://www.pashov.com/process">Pashov Audit Group</a></td>
   </tr>
@@ -125,8 +133,8 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
   <tr>
     <td align="center"><strong>20</strong></td>
     <td><a href="https://www.lunya.io/">Lunya</a></td>
-    <td>Concentrated, volatile and stable pools under one router, real yield paid from protocol fees, and launches whose liquidity is locked at graduation.</td>
-    <td align="center">private</td>
+    <td>Concentrated-liquidity DEX on Arc with three pool types behind one factory: concentrated, constant-product and two-coin stable pools.</td>
+    <td align="center"><a href="https://github.com/Valves-Sec/reports/blob/main/Lunya.pdf">Report PDF</a></td>
     <td>September 2026</td>
     <td><a href="https://www.lunya.io/">Lunya</a></td>
   </tr>
@@ -294,7 +302,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
   
 <table>
   <tr>
-    <th width="110">:date: Date</th>
+    <th width="110">Id</th>
     <th width="220">Contest</th>
     <th width="130">Platform</th>
     <th width="180">Findings</th>
@@ -302,7 +310,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <th width="80" align="center">Rank</th>
   </tr>
   <tr>
-    <td>Dec 2025</td>
+    <td><strong>1</strong></td>
     <td><strong>Panoptic: Next Core</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>1 H, 4 M, 1 L (1 solo)</td>
@@ -310,7 +318,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">🥇 #1</td>
   </tr>
   <tr>
-    <td>Nov 2025</td>
+    <td><strong>2</strong></td>
     <td><strong>SukukFi</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>1 H, 2 M</td>
@@ -318,7 +326,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">🥉 #3</td>
   </tr>
   <tr>
-    <td>Dec 2025</td>
+    <td><strong>3</strong></td>
     <td><strong>Monolith</strong></td>
     <td><a href="https://sherlock.xyz"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
     <td>1 H, 1 M</td>
@@ -326,7 +334,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">🥉 #3</td>
   </tr>
   <tr>
-    <td>Jan 2026</td>
+    <td><strong>4</strong></td>
     <td><strong>Flying Tulip</strong></td>
     <td><a href="https://sherlock.xyz"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
     <td>---</td>
@@ -334,7 +342,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#4</td>
   </tr>
   <tr>
-    <td>May 2026</td>
+    <td><strong>5</strong></td>
     <td><strong>Monetrix</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>33 L</td>
@@ -342,7 +350,55 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#4</td>
   </tr>
   <tr>
-    <td>Oct 2025</td>
+      <td><strong>6</strong></td>
+      <td>Revert v4lend</td>
+      <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
+      <td> 6 H, 21 M, 10 L, 4 I</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td><strong>7</strong></td>
+      <td>Morpho Midnight Adapter</td>
+      <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
+      <td> 3 L, 10 I</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td><strong>8</strong></td>
+      <td>Limit Order</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td><strong>9</strong></td>
+      <td>Onlend</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+      <tr>
+      <td><strong>10</strong></td>
+      <td>Arcadia</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+      <tr>
+      <td><strong>11</strong></td>
+      <td>Centrifuge</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+    <td><strong>12</strong></td>
     <td><strong>Avon-Contracts</strong></td>
     <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
     <td>6 M, 2 L</td>
@@ -350,7 +406,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#6</td>
   </tr>
   <tr>
-    <td>Apr 2025</td>
+    <td><strong>13</strong></td>
     <td><strong>mighty-contracts</strong></td>
     <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
     <td>4 H, 3 L</td>
@@ -358,7 +414,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#15</td>
   </tr>
   <tr>
-    <td>Jun 2025</td>
+    <td><strong>14</strong></td>
     <td><strong>succinct-network</strong></td>
     <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
     <td>3 M</td>
@@ -366,7 +422,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#27</td>
   </tr>
   <tr>
-    <td>Feb 2025</td>
+    <td><strong>15</strong></td>
     <td><strong>TermMax</strong></td>
     <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
     <td>2 M</td>
@@ -374,7 +430,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#9</td>
   </tr>
   <tr>
-    <td>May 2025</td>
+    <td><strong>16</strong></td>
     <td><strong>Blackhole</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>2 M</td>
@@ -382,7 +438,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#17</td>
   </tr>
   <tr>
-    <td>Jun 2025</td>
+    <td><strong>17</strong></td>
     <td><strong>pike-tapio-monrepo</strong></td>
     <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
     <td>2 M, 4 L</td>
@@ -390,7 +446,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#18</td>
   </tr>
   <tr>
-    <td>May 2025</td>
+    <td><strong>18</strong></td>
     <td><strong>ammalgam-contracts</strong></td>
     <td><a href="https://sherlock.xyz"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
     <td>1 H</td>
@@ -398,7 +454,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#18</td>
   </tr>
   <tr>
-    <td>Sep 2025</td>
+    <td><strong>19</strong></td>
     <td><strong>Summer.fi</strong></td>
     <td><a href="https://sherlock.xyz"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
     <td>1 M</td>
@@ -406,7 +462,7 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#8</td>
   </tr>
   <tr>
-    <td>Aug 2025</td>
+    <td><strong>20</strong></td>
     <td><strong>Morpheus</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>1 M</td>
@@ -414,54 +470,16 @@ Hi, I'm **Veselin Vachkov**, a smart contract security researcher with a solid W
     <td align="center">#10</td>
   </tr>
   <tr>
-    <td>Dec 2024</td>
+    <td><strong>21</strong></td>
     <td><strong>Flex Perpetuals</strong></td>
     <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
     <td>1 M</td>
     <td>$0.93</td>
     <td align="center">#6</td>
   </tr>
-  <tr>
-      <td><strong>Onlend</strong></td>
-      <td>Perpetuals</td>
-      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
-      <td>-</td>
-      <td align="center">-</td>
-      <td>-</td>
-    </tr>
-      <tr>
-      <td><strong>Arcadia</strong></td>
-      <td>Perpetuals</td>
-      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
-      <td>-</td>
-      <td align="center">-</td>
-      <td>-</td>
-    </tr>
-      <tr>
-      <td><strong>Centrifuge</strong></td>
-      <td>Perpetuals</td>
-      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
-      <td>-</td>
-      <td align="center">-</td>
-      <td>-</td>
-    </tr>
-      <tr>
-      <td><strong>Limit Order</strong></td>
-      <td>Perpetuals</td>
-      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
-      <td>-</td>
-      <td align="center">-</td>
-      <td>-</td>
-    </tr>
-  <tr>
-      <td><strong>Revert v4lend</strong></td>
-      <td>Uniswap v4-native lending</td>
-      <td><a href="https://cantina.xyz"><img src="https://img.shields.io/badge/Cantina-0ea5e9?style=flat&logoColor=white" alt="Cantina"></a></td>
-      <td> 6 H, 21 M</td>
-      <td align="center">-</td>
-      <td>-</td>
-    </tr>
 </table>
+
+</div>
 
 ## 🛡️ Protocol Contributions
 
